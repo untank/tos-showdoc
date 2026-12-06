@@ -1,0 +1,83 @@
+services:
+  showdoc:
+    image: star7th/showdoc:v3.9.8
+    container_name: showdoc
+    restart: unless-stopped
+    ports:
+      - "18092:8080"
+    user: "1000:1000"
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        mkdir -p /var/www/html
+        rsync -a --no-owner --no-group --exclude='Sqlite/' --exclude='Public/Uploads/' /showdoc_data/html/ /var/www/html/
+        mkdir -p /var/www/html/Sqlite /var/www/html/Public/Uploads /var/www/html/server/Application/Runtime /var/www/html/server/app/Runtime
+        [ -f /var/www/html/Sqlite/showdoc.db.php ] || cp /showdoc_data/html/Sqlite/showdoc.db.php /var/www/html/Sqlite/
+        [ -f /var/www/html/Sqlite/.user.ini ] || cp /showdoc_data/html/Sqlite/.user.ini /var/www/html/Sqlite/
+        [ -f /var/www/html/Sqlite/deny.php ] || cp /showdoc_data/html/Sqlite/deny.php /var/www/html/Sqlite/
+        chmod -R u+rwX /var/www/html/Sqlite /var/www/html/Public/Uploads /var/www/html/install /var/www/html/server/Application/Runtime /var/www/html/server/app/Runtime
+        chmod 666 /var/www/html/server/Application/Home/Conf/config.php /var/www/html/web/index.html /var/www/html/web_src/index.html || true
+        cat > /tmp/php-fpm.conf <<'EOF'
+        [global]
+        error_log = /proc/self/fd/2
+        daemonize = no
+        [www]
+        listen = 127.0.0.1:9000
+        pm = dynamic
+        pm.max_children = 5
+        pm.start_servers = 2
+        pm.min_spare_servers = 1
+        pm.max_spare_servers = 3
+        catch_workers_output = yes
+        clear_env = no
+        EOF
+        cat > /tmp/nginx.conf <<'EOF'
+        worker_processes 1;
+        pid /tmp/nginx.pid;
+        error_log /dev/stderr warn;
+        events { worker_connections 1024; }
+        http {
+          include /etc/nginx/mime.types;
+          default_type application/octet-stream;
+          access_log /dev/stdout;
+          client_body_temp_path /tmp/client_temp;
+          proxy_temp_path /tmp/proxy_temp;
+          fastcgi_temp_path /tmp/fastcgi_temp;
+          uwsgi_temp_path /tmp/uwsgi_temp;
+          scgi_temp_path /tmp/scgi_temp;
+          server {
+            listen 8080;
+            server_name _;
+            root /var/www/html;
+            index index.php index.html;
+            location / { try_files $$uri $$uri/ /index.php?$$query_string; }
+            location ~ \.php$$ {
+              fastcgi_split_path_info ^(.+\.php)(/.+)$$;
+              fastcgi_pass 127.0.0.1:9000;
+              include /etc/nginx/fastcgi_params;
+              fastcgi_param SCRIPT_FILENAME $$document_root$$fastcgi_script_name;
+              fastcgi_read_timeout 600;
+            }
+            location ~* ^/(server/bin|sqlite|public/uploads)/ { deny all; }
+          }
+        }
+        EOF
+        /usr/local/sbin/php-fpm -F -y /tmp/php-fpm.conf &
+        exec /usr/sbin/nginx -c /tmp/nginx.conf -e /dev/stderr -g 'daemon off;'
+    environment:
+      - "TZ=Asia/Shanghai"
+      - "HOME=/tmp"
+    volumes:
+      - "/Volume1/DockerAppData/showdoc/html:/var/www/html"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -S -O /dev/null http://127.0.0.1:8080/ 2>&1 | grep -Eq 'HTTP/.* (200|301|302)' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18092
+    protocol: http

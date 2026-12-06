@@ -1,0 +1,207 @@
+[zh-cn]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc 是开源的在线文档与知识库系统，适合团队编写 API 文档、数据字典、技术文档和内部 Wiki。支持 Markdown 编辑、文档树与权限管理、历史版本、评论、附件与图片上传、API 调试、导出和团队协作。数据保存在应用数据目录的 SQLite 数据库中，首次打开进入安装向导。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 star7th/showdoc:v3.9.8，以非 root（UID/GID 1000）运行 nginx + php-fpm。支持 Markdown 文档、权限、历史版本、附件与 API 文档；数据保存在 DockerAppData/showdoc/html，首次打开进入安装向导。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。数据保存在 DockerAppData/showdoc/html，目录需对 UID/GID 1000 可写；首次打开进入安装向导，请设置管理员账号并完成初始化。容器内以 1000 运行 nginx 与 php-fpm，未启用官方镜像的每日自动备份和 mock 服务，请自行备份数据卷。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[zh-hk]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc 是开源的在线文档与知识库系统，适合团队编写 API 文档、数据字典、技术文档和内部 Wiki。支持 Markdown 编辑、文档树与权限管理、历史版本、评论、附件与图片上传、API 调试、导出和团队协作。数据保存在应用数据目录的 SQLite 数据库中，首次打开进入安装向导。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 star7th/showdoc:v3.9.8，以非 root（UID/GID 1000）运行 nginx + php-fpm。支持 Markdown 文档、权限、历史版本、附件与 API 文档；数据保存在 DockerAppData/showdoc/html，首次打开进入安装向导。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。数据保存在 DockerAppData/showdoc/html，目录需对 UID/GID 1000 可写；首次打开进入安装向导，请设置管理员账号并完成初始化。容器内以 1000 运行 nginx 与 php-fpm，未启用官方镜像的每日自动备份和 mock 服务，请自行备份数据卷。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[en-us]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ko-kr]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ja-jp]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[de-de]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[fr-fr]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[it-it]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[es-es]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[hu-hu]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[pl-pl]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[tr-tr]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ru-ru]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[pt-pt]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[cs-cz]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[da-dk]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[nl-nl]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[nb-no]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[sv-se]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[el-gr]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ro-ro]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[th-th]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[vi-vn]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[id-id]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ar-sa]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[he-il]
+name = "ShowDoc"
+auth = "Lesmor"
+version = "3.9.8-1"
+descript = "ShowDoc is an open-source online documentation and knowledge base for teams. It is used for API docs, data dictionaries, technical documentation and internal wikis, with Markdown editing, document trees and permissions, revision history, comments, attachments and images, API debugging, exports and team collaboration. Data is stored in a SQLite database in the application data directory. The first visit opens the install wizard."
+release_note = "First release: official image star7th/showdoc:v3.9.8, running nginx + php-fpm as a non-root user (UID/GID 1000). Markdown docs, permissions, revision history, attachments and API documentation. Data: DockerAppData/showdoc/html. First visit opens the install wizard."
+important = "DockerEngine required. Data is stored in DockerAppData/showdoc/html and must be writable by UID/GID 1000. The first visit opens the install wizard. Create the administrator account and complete setup. nginx and php-fpm run as UID 1000. The upstream image's daily backup loop and mock service are not started, so back up the data volume yourself. Plain HTTP. Use a TLS reverse proxy before exposing it online."
